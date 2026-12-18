@@ -1,5 +1,9 @@
 # Streamlit-Notify
 
+[![PyPI](https://img.shields.io/pypi/v/streamlit-notify.svg)](https://pypi.org/project/streamlit-notify/)
+[![Docs](https://readthedocs.org/projects/streamlit-notify/badge/?version=latest)](https://streamlit-notify.readthedocs.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A Streamlit component that provides status elements that persist across reruns.
 
 Demo App: https://st-notify.streamlit.app/
@@ -11,15 +15,6 @@ Demo App: https://st-notify.streamlit.app/
 ```bash
 pip install streamlit-notify
 ```
-
-## Development
-
-```bash
-pip install -r requirements-dev.txt
-pre-commit install # now pre-commit will run automatically on git commit
-```
-
-It is also possible to run pre-commit via: `pre-commit run --all-files`
 
 ## Documentation
 
@@ -120,3 +115,12 @@ stn.has_notifications()
 # check only specific type
 stn.error.has_notifications()
 ```
+
+## Development
+
+```bash
+pip install -r requirements-dev.txt
+pre-commit install # now pre-commit will run automatically on git commit
+```
+
+It is also possible to run pre-commit via: `pre-commit run --all-files`
