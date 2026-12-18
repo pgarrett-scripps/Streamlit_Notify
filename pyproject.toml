@@ -19,7 +19,7 @@ dependencies = [
     "streamlit",
     "packaging",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 
 [project.urls]
